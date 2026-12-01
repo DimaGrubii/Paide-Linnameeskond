@@ -594,13 +594,13 @@ function initMatchdayToggle() {
 /* 6. HERO EDITORIAL STORIES SWITCHER                                         */
 /* -------------------------------------------------------------------------- */
 const defaultHeroStory = {
-  tag: 'KOGUKOND • SPORDIMEDITSIIN',
-  title: 'JÄRVAMAAL AVATI SPORDIMEDITSIINITEENUS!',
-  date: '20. NOVEMBER 2026',
+  tag: 'KLUBI • STRATEEGIA & ANALÜÜTIKA',
+  title: 'KRISTJAN TAMLAK LIITUS PAIDE LINNAMEESKONNAGA!',
+  date: '1. DETSEMBER 2026',
   readTime: '2 MIN LUGEMIST',
-  desc: 'Järvamaa noorsportlased saavad nüüd läbida spordimeditsiinilisi tervisekontrolle ja koormusteste kodu lähedal, ilma et peaksid Tallinnasse või Tartusse sõitma. Teste teeb AS Järvamaa Haigla ning eesmärk on jälgida noorte terviseseisundit, ennetada vigastusi ja pakkuda neile terviklikku tuge.',
-  image: 'assets/img/news/PEEK_inauguration.jpg',
-  link: 'uudised/2026/artikkel-jarvamaal-avati-spordimeditsiiniteenus.html',
+  desc: 'Paide Linnameeskonnas alustas tööd strateegia- ja analüütikajuht Kristjan Tamlak, kelle ülesanne on toetada klubi pikaajalise strateegia elluviimist ning tuua andmeanalüüs senisest tugevamalt klubi juhtimisse ja igapäevatöösse.',
+  image: 'assets/img/news/newCEO.jpg',
+  link: 'uudised/2026/artikkel-kristjan-tamlak-liitus-paide-linnameeskonnaga.html',
   btnText: 'Loe täispikka uudist'
 };
 
@@ -1120,6 +1120,16 @@ function initNewsFilters() {
       },
       secondary: [
         {
+          href: 'uudised/2026/artikkel-kristjan-tamlak-liitus-paide-linnameeskonnaga.html',
+          img: 'assets/img/news/newCEO.jpg',
+          alt: 'Kristjan Tamlak liitus Paide Linnameeskonnaga!',
+          badge: 'KOGUKOND & KLUBI',
+          badgeClass: 'bg-navy-700',
+          date: '1. DETSEMBER 2026 • 2 MIN',
+          title: 'Kristjan Tamlak liitus Paide Linnameeskonnaga!',
+          excerpt: 'Paide Linnameeskonnas alustas tööd strateegia- ja analüütikajuht Kristjan Tamlak, kelle ülesanne on toetada klubi pikaajalise strateegia elluviimist ning tuua andmeanalüüs senisest tugevamalt klubi juhtimisse ja igapäevatöösse.'
+        },
+        {
           href: 'uudised/2026/artikkel-jarvamaal-avati-spordimeditsiiniteenus.html',
           img: 'assets/img/news/PEEK_inauguration.jpg',
           alt: 'Järvamaal avati spordimeditsiiniteenus!',
@@ -1138,16 +1148,6 @@ function initNewsFilters() {
           date: '13. NOVEMBER 2026 • 2 MIN',
           title: 'Paide kostitas Kalevit üheksa väravaga!',
           excerpt: 'Paide Linnameeskond tõmbas hõbedasele 2026. aastale joone alla koduses jalgpallihallis alistades treeningmängus Tallinna Kalevi 9:0.'
-        },
-        {
-          href: 'uudised/2026/artikkel-aitah-ebrima-jarju.html',
-          img: 'assets/img/news/goodbye_Ebrima.jpeg',
-          alt: 'Aitäh nende imeliste aastate eest, Ebrima!',
-          badge: 'ESINDUSMEESKOND',
-          badgeClass: 'bg-navy',
-          date: '10. NOVEMBER 2026 • 4 MIN',
-          title: 'Aitäh nende imeliste aastate eest, Ebrima!',
-          excerpt: 'Paide Linnameeskonna väravavaht, kümnel korral Gambia rahvuskoondist esindanud ning Järvamaa esindusklubi ridades nii Evald Tipneri karika kui ka Eesti superkarika võitnud Ebrima Jarju (28) lahkub viie ühise hooaja järel Paide Linnameeskonnast.'
         }
       ]
     },
@@ -1300,21 +1300,31 @@ function initNewsFilters() {
     },
     kogukond: {
       lead: {
-        img: 'assets/img/news/PEEK_inauguration.jpg',
-        alt: 'Järvamaal avati spordimeditsiiniteenus!',
+        img: 'assets/img/news/newCEO.jpg',
+        alt: 'Kristjan Tamlak liitus Paide Linnameeskonnaga!',
         badge1: 'KOGUKOND & KLUBI',
-        badge2: 'SPORDIMEDITSIIN',
-        metaLeft: 'AS Järvamaa Haigla • PEEK kompetentsikeskus',
-        metaRight: '20. NOVEMBER 2026',
-        kicker: 'KOGUKOND • JÄRVAMAA LIIKUMISE JA SPORDI KOMPETENTSIKESKUS',
-        title: 'Järvamaal avati spordimeditsiiniteenus!',
-        href: 'uudised/2026/artikkel-jarvamaal-avati-spordimeditsiiniteenus.html',
-        excerpt: 'Järvamaa noorsportlased saavad nüüd läbida spordimeditsiinilisi tervisekontrolle ja koormusteste kodu lähedal, ilma et peaksid Tallinnasse või Tartusse sõitma. Teste teeb AS Järvamaa Haigla ning eesmärk on jälgida noorte terviseseisundit, ennetada vigastusi ja pakkuda neile terviklikku tuge.',
+        badge2: 'JUHTKOND',
+        metaLeft: 'Kristjan Tamlak • Strateegia- ja analüütikajuht',
+        metaRight: '1. DETSEMBER 2026',
+        kicker: 'KLUBI • STRATEEGIA & ANALÜÜTIKA',
+        title: 'Kristjan Tamlak liitus Paide Linnameeskonnaga!',
+        href: 'uudised/2026/artikkel-kristjan-tamlak-liitus-paide-linnameeskonnaga.html',
+        excerpt: 'Paide Linnameeskonnas alustas tööd strateegia- ja analüütikajuht Kristjan Tamlak, kelle ülesanne on toetada klubi pikaajalise strateegia elluviimist ning tuua andmeanalüüs senisest tugevamalt klubi juhtimisse ja igapäevatöösse.',
         author: 'Paide Linnameeskond',
         avatar: 'assets/img/photos/main_team_article.jpeg',
         ctaText: 'Loe täispikka uudist'
       },
       secondary: [
+        {
+          href: 'uudised/2026/artikkel-jarvamaal-avati-spordimeditsiiniteenus.html',
+          img: 'assets/img/news/PEEK_inauguration.jpg',
+          alt: 'Järvamaal avati spordimeditsiiniteenus!',
+          badge: 'KOGUKOND',
+          badgeClass: 'bg-navy-700',
+          date: '20. NOVEMBER 2026 • 2 MIN',
+          title: 'Järvamaal avati spordimeditsiiniteenus!',
+          excerpt: 'Järvamaa noorsportlased saavad nüüd läbida spordimeditsiinilisi tervisekontrolle ja koormusteste kodu lähedal, ilma et peaksid Tallinnasse või Tartusse sõitma.'
+        },
         {
           href: 'uudised/2026/artikkel-fannibuss.html',
           img: 'assets/img/photos/Fanbus_web.jpg',
@@ -1334,16 +1344,6 @@ function initNewsFilters() {
           date: '14. JUULI 2026 • 3 MIN',
           title: 'Linnameeskond täienes kahe spordiedendajaga',
           excerpt: 'Paide Linnameeskonna klubistruktuur ja sporditöö laienesid kahe kogenud spordiedendaja liitumisega, et tugevdada kohalikku kogukonnatööd.'
-        },
-        {
-          href: 'uudised/2026/artikkel-horticom-vaetab.html',
-          img: 'assets/img/news/horticom-vaetab-klubi-kasvab.jpg',
-          alt: 'Horticom väetab, klubi kasvab!',
-          badge: 'KOGUKOND & KLUBI',
-          badgeClass: 'bg-crimson',
-          date: '20. JUUNI 2026 • 3 MIN',
-          title: 'Horticom väetab, klubi kasvab!',
-          excerpt: 'Paide Linnameeskonna treening- ja mängukeskkonna üheks oluliseks osaks on kvaliteetne muruväljak ning koostöö ettevõttega Horticom.'
         }
       ]
     }
