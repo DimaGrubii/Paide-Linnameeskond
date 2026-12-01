@@ -459,41 +459,12 @@
     }
   };
 
-  function initMaintenanceBanner() {
-    if (document.getElementById('maintenance-banner') || !document.body) return;
-    const bannerHtml = `
-      <aside id="maintenance-banner" class="bg-crimson text-white text-xs sm:text-sm font-sans py-2.5 px-4 relative z-50 border-b border-black/15 shadow-sm" aria-label="Hooldusteade">
-        <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/20 text-white flex-shrink-0" aria-hidden="true">
-              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-              </svg>
-            </span>
-            <div class="text-xs sm:text-[13px] leading-snug">
-              <span class="font-black uppercase tracking-wider bg-white/20 px-1.5 py-0.5 rounded text-[10px] mr-1.5">HOOLDUS</span>
-              <span class="font-bold">Veebileht on hetkel hoolduses ja uuendamisel.</span>
-              <span class="text-white/95">Kuvatav informatsioon võib ajutiselt sisaldada ebatäpsusi.</span>
-              <span class="hidden lg:inline text-white/75 ml-1.5">/ Website is under maintenance — displayed information may be inaccurate.</span>
-            </div>
-          </div>
-          <div class="flex items-center gap-2 flex-shrink-0">
-            <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-white/85 hidden sm:inline px-2 py-0.5 rounded bg-black/15">ARENDUSJÄRGUS</span>
-          </div>
-        </div>
-      </aside>
-    `;
-    document.body.insertAdjacentHTML('afterbegin', bannerHtml);
-  }
-
   // Run on DOM ready
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
-      initMaintenanceBanner();
       initCookieConsent();
     });
   } else {
-    initMaintenanceBanner();
     initCookieConsent();
   }
 
