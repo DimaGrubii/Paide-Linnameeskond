@@ -132,15 +132,6 @@
       "photo": "assets/img/players/tur.jpeg"
     },
     {
-      "number": "8",
-      "name": "Henrik Ojamaa",
-      "positionCode": "PK",
-      "position": "Poolkaitsja",
-      "birthDate": "20.05.1991",
-      "citizenship": "Eesti",
-      "photo": "assets/img/players/he_ojamaa.jpeg"
-    },
-    {
       "number": "9",
       "name": "Henri Anier",
       "positionCode": "R",
@@ -328,15 +319,6 @@
       "birthDate": "25.01.2004",
       "citizenship": "Eesti",
       "photo": "assets/img/players/d_luts.jpeg"
-    },
-    {
-      "number": "99",
-      "name": "Ebrima Jarju",
-      "positionCode": "VV",
-      "position": "Väravavaht",
-      "birthDate": "16.03.1998",
-      "citizenship": "Gambia",
-      "photo": "assets/img/players/jarju.jpeg"
     }
   ],
   "topScorers": [

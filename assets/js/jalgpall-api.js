@@ -780,10 +780,10 @@ const JalgpallSync = (function () {
         const activeLabel = document.getElementById('squad-active-filter-label');
         if (activeLabel) {
           const titles = {
-            'all': 'KÕIK MÄNGIJAD JA PERSONAL (37)',
-            'VV': 'VÄRAVAVAHID (3)',
+            'all': 'KÕIK MÄNGIJAD JA PERSONAL (35)',
+            'VV': 'VÄRAVAVAHID (2)',
             'K': 'KAITSJAD (10)',
-            'PK': 'POOLKAITSJAD (8)',
+            'PK': 'POOLKAITSJAD (7)',
             'R': 'RÜNDAJAD (8)',
             'STAFF': 'TREENERID JA PERSONAL (8)'
           };
