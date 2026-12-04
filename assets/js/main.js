@@ -594,13 +594,13 @@ function initMatchdayToggle() {
 /* 6. HERO EDITORIAL STORIES SWITCHER                                         */
 /* -------------------------------------------------------------------------- */
 const defaultHeroStory = {
-  tag: 'KLUBI • STRATEEGIA & ANALÜÜTIKA',
-  title: 'KRISTJAN TAMLAK LIITUS PAIDE LINNAMEESKONNAGA!',
-  date: '1. DETSEMBER 2026',
-  readTime: '2 MIN LUGEMIST',
-  desc: 'Paide Linnameeskonnas alustas tööd strateegia- ja analüütikajuht Kristjan Tamlak, kelle ülesanne on toetada klubi pikaajalise strateegia elluviimist ning tuua andmeanalüüs senisest tugevamalt klubi juhtimisse ja igapäevatöösse.',
-  image: 'assets/img/news/newCEO.jpg',
-  link: 'uudised/2026/artikkel-kristjan-tamlak-liitus-paide-linnameeskonnaga.html',
+  tag: 'ESINDUSMEESKOND • AKADEEMIA',
+  title: 'AITÄH ÜHISE TEEKONNA EEST, DANIEL!',
+  date: '4. DETSEMBER 2026',
+  readTime: '1 MIN LUGEMIST',
+  desc: 'Lepingu lõppemise tõttu lähevad lahku Paide Linnameeskonna ja hispaanlasest treeneri Daniel Bolufer Labella teed.',
+  image: 'assets/img/news/Daniel_departure.jpg',
+  link: 'uudised/2026/artikkel-aitah-uhise-teekonna-eest-daniel.html',
   btnText: 'Loe täispikka uudist'
 };
 
@@ -1120,6 +1120,17 @@ function initNewsFilters() {
       },
       secondary: [
         {
+          href: 'uudised/2026/artikkel-aitah-uhise-teekonna-eest-daniel.html',
+          img: 'assets/img/news/Daniel_departure.jpg',
+          imgClass: 'object-[62%_28%]',
+          alt: 'Aitäh ühise teekonna eest, Daniel!',
+          badge: 'ESINDUSMEESKOND',
+          badgeClass: 'bg-navy',
+          date: '4. DETSEMBER 2026 • 1 MIN',
+          title: 'Aitäh ühise teekonna eest, Daniel!',
+          excerpt: 'Lepingu lõppemise tõttu lähevad lahku Paide Linnameeskonna ja hispaanlasest treeneri Daniel Bolufer Labella teed.'
+        },
+        {
           href: 'uudised/2026/artikkel-kristjan-tamlak-liitus-paide-linnameeskonnaga.html',
           img: 'assets/img/news/newCEO.jpg',
           alt: 'Kristjan Tamlak liitus Paide Linnameeskonnaga!',
@@ -1138,7 +1149,26 @@ function initNewsFilters() {
           date: '20. NOVEMBER 2026 • 2 MIN',
           title: 'Järvamaal avati spordimeditsiiniteenus!',
           excerpt: 'Järvamaa noorsportlased saavad nüüd läbida spordimeditsiinilisi tervisekontrolle ja koormusteste kodu lähedal, ilma et peaksid Tallinnasse või Tartusse sõitma.'
-        },
+        }
+      ]
+    },
+    esindus: {
+      lead: {
+        img: 'assets/img/news/Daniel_departure.jpg',
+        alt: 'Aitäh ühise teekonna eest, Daniel!',
+        badge1: 'ESINDUSMEESKOND',
+        badge2: 'AKADEEMIA & U21',
+        metaLeft: 'Daniel Bolufer Labella • Paide Linnameeskond',
+        metaRight: '4. DETSEMBER 2026',
+        kicker: 'ESINDUSMEESKOND • AKADEEMIA',
+        title: 'Aitäh ühise teekonna eest, Daniel!',
+        href: 'uudised/2026/artikkel-aitah-uhise-teekonna-eest-daniel.html',
+        excerpt: 'Lepingu lõppemise tõttu lähevad lahku Paide Linnameeskonna ja hispaanlasest treeneri Daniel Bolufer Labella teed.',
+        author: 'Paide Linnameeskond',
+        avatar: 'assets/img/photos/main_team_article.jpeg',
+        ctaText: 'Loe täispikka uudist'
+      },
+      secondary: [
         {
           href: 'uudised/2026/artikkel-paide-kostitas-kalevit-uheksa-varavaga.html',
           img: 'assets/img/news/friendly_kalev.JPEG',
@@ -1148,26 +1178,7 @@ function initNewsFilters() {
           date: '13. NOVEMBER 2026 • 2 MIN',
           title: 'Paide kostitas Kalevit üheksa väravaga!',
           excerpt: 'Paide Linnameeskond tõmbas hõbedasele 2026. aastale joone alla koduses jalgpallihallis alistades treeningmängus Tallinna Kalevi 9:0.'
-        }
-      ]
-    },
-    esindus: {
-      lead: {
-        img: 'assets/img/news/friendly_kalev.JPEG',
-        alt: 'Paide kostitas Kalevit üheksa väravaga!',
-        badge1: 'ESINDUSMEESKOND',
-        badge2: 'TREENINGMÄNG • 9:0',
-        metaLeft: 'Paide Linnameeskond 9:0 Tallinna Kalev • Paide jalgpallihall',
-        metaRight: '13. NOVEMBER 2026',
-        kicker: 'ESINDUSMEESKOND • TREENINGMÄNG',
-        title: 'Paide kostitas Kalevit üheksa väravaga!',
-        href: 'uudised/2026/artikkel-paide-kostitas-kalevit-uheksa-varavaga.html',
-        excerpt: 'Paide Linnameeskond tõmbas hõbedasele 2026. aastale joone alla koduses jalgpallihallis alistades treeningmängus Tallinna Kalevi 9:0.',
-        author: 'Paide Linnameeskond',
-        avatar: 'assets/img/photos/main_team_article.jpeg',
-        ctaText: 'Loe täispikka uudist'
-      },
-      secondary: [
+        },
         {
           href: 'uudised/2026/artikkel-aitah-ebrima-jarju.html',
           img: 'assets/img/news/goodbye_Ebrima.jpeg',
@@ -1187,16 +1198,6 @@ function initNewsFilters() {
           date: '9. NOVEMBER 2026 • 2 MIN',
           title: 'Paide Linnameeskond lõpetas hooaja hõbemedalitega!',
           excerpt: 'Paide Linnameeskond lõpetas 2026. aasta A. Le Coq Premium liiga hooaja hõbemedalitega, korrates sellega klubi ajaloo parimat liigatulemust 2020. aastast. Hooaja viimases kohtumises võõrustati Paide kunstmuruväljakul Tallinna FC Florat, kellega mängiti välja 2:2 viik.'
-        },
-        {
-          href: 'uudised/2026/artikkel-tarmo-kink-jatkab-peatreenerina.html',
-          img: 'assets/img/news/Taki_contract.jpeg',
-          alt: 'Paide Linnameeskonna peatreenerina jätkab Tarmo Kink!',
-          badge: 'ESINDUSMEESKOND',
-          badgeClass: 'bg-navy',
-          date: '6. NOVEMBER 2026 • 2 MIN',
-          title: 'Paide Linnameeskonna peatreenerina jätkab Tarmo Kink!',
-          excerpt: '2026. aasta aprillis Paide Linnameeskonna peatreeneri kohusetäitjana ametisse asunud Tarmo Kink sõlmis klubiga uue lepingu ja jätkab klubi peatreenerina. Lepingu kestvuseks on kolm aastat.'
         }
       ]
     },
@@ -1267,6 +1268,17 @@ function initNewsFilters() {
       },
       secondary: [
         {
+          href: 'uudised/2026/artikkel-aitah-uhise-teekonna-eest-daniel.html',
+          img: 'assets/img/news/Daniel_departure.jpg',
+          imgClass: 'object-[62%_28%]',
+          alt: 'Aitäh ühise teekonna eest, Daniel!',
+          badge: 'AKADEEMIA & ESINDUS',
+          badgeClass: 'bg-navy',
+          date: '4. DETSEMBER 2026 • 1 MIN',
+          title: 'Aitäh ühise teekonna eest, Daniel!',
+          excerpt: 'Lepingu lõppemise tõttu lähevad lahku Paide Linnameeskonna ja hispaanlasest treeneri Daniel Bolufer Labella teed.'
+        },
+        {
           href: 'uudised/2026/artikkel-uute-laste-vastuvott.html',
           img: 'assets/img/news/uute-laste-vastuvott-klubisse-on-alanud.jpg',
           alt: 'Uute laste vastuvõtt klubisse on alanud!',
@@ -1285,16 +1297,6 @@ function initNewsFilters() {
           date: '10. AUGUST 2026 • 4 MIN',
           title: 'Natural Suvelaagrit nauditi täiest südamest',
           excerpt: 'Järvamaa noorte jalgpallisuve suursündmus Natural Suvelaager tõi Paidesse ja Türile kokku rekordilised 101 last.'
-        },
-        {
-          href: 'uudised/2026/artikkel-akadeemia-comfort.html',
-          img: 'assets/img/news/jalgpalliakadeemia-sai-suurtoetaja.jpg',
-          alt: 'Jalgpalliakadeemia sai suurtoetaja',
-          badge: 'AKADEEMIA',
-          badgeClass: 'bg-navy',
-          date: '26. MÄRTS 2026 • 3 MIN',
-          title: 'Jalgpalliakadeemia sai suurtoetaja',
-          excerpt: 'Paide Linnameeskonna Jalgpalliakadeemia sõlmis kolmeaastase suurtoetajalepingu ettevõttega Comfort AE AS.'
         }
       ]
     },
@@ -1355,7 +1357,7 @@ function initNewsFilters() {
         <div class="sm:w-44 h-40 sm:h-auto rounded-xl overflow-hidden bg-slate-900 flex-shrink-0 relative">
           <img src="${item.img}" 
                alt="${item.alt}" 
-               class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500">
+               class="w-full h-full object-cover ${item.imgClass || 'object-top'} transform group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-2 left-2 px-2 py-0.5 rounded ${item.badgeClass} text-white text-[9px] font-extrabold uppercase font-sans">
             ${item.badge}
           </span>
